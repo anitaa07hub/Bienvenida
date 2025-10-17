@@ -7,5 +7,8 @@ public class Adiós {
 		System.out.println("Adiós mundo!!!!!!!");
 		System.out.println("Adiós mundo!!!!!!!");
 		System.out.println("Adiós mundo!!!!!!!");
+		System.out.println("Adiós mundo!!!!!!!");
+		System.out.println("Adiós mundo!!!!!!!");
+		System.out.println("Adiós mundo!!!!!!!");
 	}
 }
